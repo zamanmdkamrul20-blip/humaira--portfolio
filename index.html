@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Humaira Tasnin | Portfolio</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --text: #1f2421;
+      --muted: #5c6660;
+      --accent: #3d6b59;
+      --accent-soft: #e6efe9;
+      --border: #e3e0d8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 32px 16px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      margin-bottom: 22px;
+      box-shadow: 0 8px 24px rgba(31, 36, 33, 0.04);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 6px;
+      letter-spacing: 0.3px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 18px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .info-box {
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14px;
+    }
+
+    .info-box span {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 2px;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 20px rgba(31, 36, 33, 0.03);
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-bottom: 14px;
+      color: var(--accent);
+    }
+
+    p {
+      color: var(--text);
+      font-size: 15.5px;
+    }
+
+    .interests {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .interest-card {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      background: #fcfbf8;
+    }
+
+    .interest-card h3 {
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+
+    .interest-card p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .showcase-item {
+      border-left: 3px solid var(--accent);
+      padding-left: 14px;
+      margin-bottom: 16px;
+    }
+
+    .showcase-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .showcase-item h3 {
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+
+    .showcase-item p {
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13.5px;
+      margin-top: 24px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Personal Portfolio</div>
+      <h1>Humaira Tasnin</h1>
+      <div class="subtitle">Class 11 Student • Singing • Art • Peaceful Observation</div>
+
+      <div class="info-grid">
+        <div class="info-box">
+          <span>Class</span>
+          <strong>11</strong>
+        </div>
+        <div class="info-box">
+          <span>Roll</span>
+          <strong>56</strong>
+        </div>
+        <div class="info-box">
+          <span>Form</span>
+          <strong>Palash</strong>
+        </div>
+        <div class="info-box">
+          <span>College</span>
+          <strong>RCPSC</strong>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>About Me</h2>
+      <p>
+        Hello! I am Humaira Tasnin, a Class 11 student at Rajshahi Cantonment Public School and College (Roll: 56, Form: Palash). I enjoy singing, creating art, and spending quiet moments observing the world around me. Calm reflection helps me notice subtle details and express emotions naturally through art and music.
+      </p>
+    </section>
+
+    <section>
+      <h2>What I Love</h2>
+      <div class="interests">
+        <div class="interest-card">
+          <h3>Singing</h3>
+          <p>Finding calm, expression, and melody through music and vocal practice.</p>
+        </div>
+        <div class="interest-card">
+          <h3>Art</h3>
+          <p>Sketching and drawing to capture moods, aesthetics, and quiet ideas.</p>
+        </div>
+        <div class="interest-card">
+          <h3>Peaceful Observation</h3>
+          <p>Taking slow, mindful moments to observe nature and everyday surroundings.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Creative Highlights</h2>
+      <div class="showcase-item">
+        <h3>Artwork Sample — [Add Artwork Title]</h3>
+        <p>[Add medium like pencil sketch or watercolor, and a short note about what inspired it.]</p>
+      </div>
+      <div class="showcase-item">
+        <h3>Singing &amp; Reflection — [Add Song / Note Title]</h3>
+        <p>[Optional: add a link or short note about a song or quiet observation.]</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>
+        Institution: Rajshahi Cantonment Public School and College, Rajshahi<br />
+        Email: <a href="mailto:humaira.tasnin@example.com">humaira.tasnin@example.com</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Humaira Tasnin. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
